@@ -1,9 +1,9 @@
  <div align="center">
 
 <!-- CYBERPUNK NEON CITY OPENING — NO NAME -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050014,20:10002B,45:35005C,70:8B00FF,100:00E5FF&section=header&animation=twinkling" />
+<img width="100%" src="./cyberpunk-neon-city.gif" alt="Animated Cyberpunk Neon City" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=800&lines=DEVELOPER+%7C+TECHNOLOGY+ENTHUSIAST;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+INNOVATIVE+SOLUTIONS;TURNING+IDEAS+INTO+REALITY" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
 </div>
 
@@ -23,7 +23,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 *Exploring technology. Expanding possibilities. Building the future.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
-![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E000FF)
+![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
 
 </div>
 
@@ -45,11 +45,10 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ---
 
 <div align="center">
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:9D00FF,100:FF00A8&height=5&section=header" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
 </div>
 
 ## ⚡ Technologies & Tools
-
 <div align="center">
  
 ### 💻 Programming Languages
@@ -75,9 +74,9 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ### 🤖 AI | ML | DL
 
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=00F5FF)](https://numpy.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=FFFFFF)](https://pandas.pydata.org/)
-[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=FFFFFF)](https://scipy.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)](https://matplotlib.org/)
 [![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)](https://xgboost.readthedocs.io/)
@@ -137,25 +136,24 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ---
 
 <div align="center">
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:9D00FF,100:FF00A8&height=5&section=header" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
 </div>
 
 ## 📈 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF00A8&icon_color=00F5FF&text_color=FFFFFF)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF00A8&text_color=FFFFFF)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00A8&currStreakLabel=00F5FF)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
 
 </div>
 
 ---
-
-<!-- CYBERPUNK NEON CITY VISUALIZATION -->
+<!-- GITHUB CONTRIBUTION VISUALIZATION -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:050014,25:240044,55:7500C8,80:00CFFF,100:FF00A8&section=header&animation=twinkling" />
+![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B?format=png)
 
 </div>
 
@@ -198,7 +196,7 @@ I believe in:
 
 **© Biswadeep Biswas**
 
-<!-- CYBERPUNK NEON CITY CLOSING — NO NAME -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00E5FF,25:0066FF,55:6A00FF,80:BE00FF,100:050014&section=footer&animation=twinkling" />
+<!-- CYBERPUNK NEON CITY CLOSING -->
+<img width="100%" src="./cyberpunk-neon-city.gif" alt="Animated Cyberpunk Neon City" />
 
 </div>
