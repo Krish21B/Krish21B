@@ -150,6 +150,13 @@ For me, programming is more than writing code — it's about curiosity, creativi
 </div>
 
 ---
+<!-- GITHUB CONTRIBUTION VISUALIZATION -->
+<div align="center">
+
+![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B?format=png)
+
+</div>
+---
 </div>
 
 ## 🎯 My Philosophy
