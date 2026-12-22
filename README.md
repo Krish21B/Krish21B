@@ -1,21 +1,35 @@
+ <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:172554,70:7C3AED,100:00D4FF&height=190&section=header&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Exploring+Technology;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
+
+</div>
+
 Hello! I'm **Biswadeep**, a technology enthusiast with a strong interest in software development, artificial intelligence, and emerging technologies.
+
 I enjoy exploring how technology works, understanding complex problems, and transforming ideas into practical solutions.
+
 I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
+
 For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
 
 ---
 
-<div align="center">
+<br>
 
-![Cinematic Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:005C97,100:00D4FF&height=180&section=header&text=BISWADEEP%20BISWAS&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn)
+<div align="center">
 
 ### Developer | Technology Enthusiast | Problem Solver
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+technology.;Expanding+possibilities.;Building+the+future." alt="Animated introduction" />
+*Exploring technology. Expanding possibilities. Building the future.*
 
-[![GitHub Profile Views](https://komarev.com/ghpvc/?username=Krish21B&label=GitHub%20Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/Krish21B)
+[![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
+![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
 
 </div>
+
+<br>
 
 ---
 
@@ -32,14 +46,22 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ---
 
+<div align="center">
+<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=3&section=header" />
+</div>
+
 ## ⚡ Technologies & Tools
+
+<div align="center">
 
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=30)](https://www.w3schools.com/sql/)
+[![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=60)](https://www.w3schools.com/sql/)
+
+<br>
 
 ### 🌐 Development
 
@@ -50,6 +72,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
 [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
+
+<br>
 
 ### 🤖 AI | ML | DL
 
@@ -74,6 +98,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![SHAP](https://img.shields.io/badge/SHAP-FF6B35?style=for-the-badge)](https://shap.readthedocs.io/)
 [![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
 
+<br>
+
 ### 📊 Data Analysis
 
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
@@ -85,11 +111,15 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Xarray](https://img.shields.io/badge/Xarray-069AF3?style=for-the-badge)](https://xarray.dev/)
 [![Vaex](https://img.shields.io/badge/Vaex-5B8FF9?style=for-the-badge)](https://vaex.io/)
 
+<br>
+
 ### 🗄️ Database
 
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+
+<br>
 
 ### 🛠️ Tools & Platforms
 
@@ -102,25 +132,43 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com/)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
 
+</div>
+
+<div align="center">
+<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=3&section=header" />
+</div>
+
+<br>
+
 ---
 
 ## 📈 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
+
+---
+
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E63946&center=true&vCenter=true&width=600&lines=Code.;Create.;Innovate.;Repeat." />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Krish21B/Krish21B/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" />
 
 </div>
 
 ---
 
+</div>
+
 ## 🎯 My Philosophy
 
-"Stay curious. Think critically. Learn continuously. Create something meaningful."
+> "Stay curious. Think critically. Learn continuously. Create something meaningful."
 
 I believe in:
 
@@ -136,11 +184,10 @@ I believe in:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadeep-biswas-77965a2b6)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.krish21/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NuiPEdAJs/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BiswadeepBisw17)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadeep-biswas-77965a2b6)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.krish21/)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NuiPEdAJs/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BiswadeepBisw17)
 
 </div>
 
@@ -150,10 +197,10 @@ I believe in:
 
 ### Thanks for visiting my profile! 👋
 
-**learning. Exploring. Evolving.**
+*learning. Exploring. Evolving.*
 
-© Biswadeep Biswas
+**© Biswadeep Biswas**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:005C97,100:090979&height=120&section=footer" width="100%" alt="Cinematic footer wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,40:172554,100:050816&height=160&section=footer&animation=fadeIn" />
 
 </div>
