@@ -1,4 +1,12 @@
 <div align="center">
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312E81,50:2563EB,75:06B6D4,100:020617&height=180&section=header&animation=twinkling"
+    alt="Animated Digital Technology Banner"
+  />
+</div>
+
+<div align="center">
  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 </div>
 
@@ -196,7 +204,9 @@ I believe in:
 
 **© Biswadeep Biswas**
 
-<!-- CYBERPUNK NEON CITY CLOSING -->
-<img width="100%" src="./cyberpunk-neon-city.gif" alt="Animated Cyberpunk Neon City" />
-
+<img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312E81,50:2563EB,75:06B6D4,100:020617&height=150&section=footer&animation=twinkling"
+    alt="Animated Digital Technology Footer"
+  />
 </div>
