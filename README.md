@@ -45,20 +45,27 @@ For me, programming is more than writing code — it's about curiosity, creativi
 **Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Java](https://github.com/user-attachments/assets/ebc50ffe-fb8b-43e2-aa12-846e3c018692)
+![JavaScript](https://github.com/user-attachments/assets/324f9d7e-be70-41b8-b0da-94a258a9e4fb)
+![SQL](https://github.com/user-attachments/assets/5c6a95c9-d2e7-41e7-a519-37ff68593777)
 
 **Development**
 
+![HTML](https://github.com/user-attachments/assets/2e85c4a5-5ef3-4f21-a574-2e3a7c2ddf97)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![FastAPI](https://github.com/user-attachments/assets/a273d37a-9b80-41ef-9817-837f4fba1e68)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Data & Geospatial**
+**Data Analysis**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Database**
+
+![MongoDB]()
+![MySQL]()
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Tools**
