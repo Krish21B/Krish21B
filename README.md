@@ -40,6 +40,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ## ⚡ Technologies & Tools
 <div align="center">
+ 
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
