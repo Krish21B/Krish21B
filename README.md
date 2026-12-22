@@ -41,14 +41,14 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ## ⚡ Technologies & Tools
 
 ### 💻 Programming Languages
-
+<div align="center">
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=60)](https://www.w3schools.com/sql/)
-
+</div>
 ### 🌐 Development
-
+<div align="center">
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
@@ -56,9 +56,9 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
 [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
-
+</div>
 ### 🤖 AI | ML | DL
-
+<div align="center">
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
@@ -79,9 +79,9 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Optuna](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge)](https://optuna.org/)
 [![SHAP](https://img.shields.io/badge/SHAP-FF6B35?style=for-the-badge)](https://shap.readthedocs.io/)
 [![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
-
+</div>
 ### 📊 Data Analysis
-
+<div align="center">
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge)](https://pola.rs/)
@@ -90,15 +90,15 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![PyArrow](https://img.shields.io/badge/PyArrow-3776AB?style=for-the-badge)](https://arrow.apache.org/docs/python/)
 [![Xarray](https://img.shields.io/badge/Xarray-069AF3?style=for-the-badge)](https://xarray.dev/)
 [![Vaex](https://img.shields.io/badge/Vaex-5B8FF9?style=for-the-badge)](https://vaex.io/)
-
+</div>
 ### 🗄️ Database
-
+<div align="center">
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
-
+</div>
 ### 🛠️ Tools & Platforms
-
+<div align="center">
 [![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
 [![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
@@ -107,21 +107,16 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Cloudflare](https://skillicons.dev/icons?i=cloudflare)](https://www.cloudflare.com/)
 [![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com/)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
-
+</div>
 ---
 
 ## 📈 GitHub Statistics
 
 <div align="center">
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
-
 </div>
-
 ---
 
 ## 🎯 My Philosophy
@@ -160,7 +155,7 @@ I believe in:
 
 ### Thanks for visiting my profile! 👋
 
-*Always learning. Always exploring. Always evolving.*
+*learning. Exploring. Evolving.*
 
 **© Biswadeep Biswas**
 
