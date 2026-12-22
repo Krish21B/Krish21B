@@ -1,9 +1,9 @@
  <div align="center">
 
-<!-- CINEMATIC 3D OPENING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,25:1E1B4B,55:4338CA,80:2563EB,100:06B6D4&text=Krish&fontColor=FFFFFF&fontSize=52&fontAlignY=40&animation=fadeIn" />
+<!-- CYBERPUNK 3D NEON OPENING -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050014,20:17002B,45:4B0082,70:BE00FF,100:00E5FF&text=KRISH&fontColor=FFFFFF&fontSize=65&fontAlignY=48&animation=twinkling&stroke=00F5FF&strokeWidth=2" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=23&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=800&lines=DEVELOPER+%7C+TECHNOLOGY+ENTHUSIAST;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+INNOVATIVE+SOLUTIONS;TURNING+IDEAS+INTO+REALITY" />
 
 </div>
 
@@ -23,7 +23,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 *Exploring technology. Expanding possibilities. Building the future.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
-![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
+![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E000FF)
 
 </div>
 
@@ -45,10 +45,11 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ---
 
 <div align="center">
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:9D00FF,100:FF00A8&height=5&section=header" />
 </div>
 
 ## ⚡ Technologies & Tools
+
 <div align="center">
  
 ### 💻 Programming Languages
@@ -74,9 +75,9 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ### 🤖 AI | ML | DL
 
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=00F5FF)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=FFFFFF)](https://pandas.pydata.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=FFFFFF)](https://scipy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)](https://matplotlib.org/)
 [![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)](https://xgboost.readthedocs.io/)
@@ -136,30 +137,29 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ---
 
 <div align="center">
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:9D00FF,100:FF00A8&height=5&section=header" />
 </div>
 
 ## 📈 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF00A8&icon_color=00F5FF&text_color=FFFFFF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF00A8&text_color=FFFFFF)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00A8&currStreakLabel=00F5FF)
 
 </div>
 
 ---
-<!-- GITHUB CONTRIBUTION VISUALIZATION -->
+
+<!-- CYBERPUNK NEON CONTRIBUTION DIVIDER -->
 <div align="center">
 
-![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B?format=png)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:050014,35:4B0082,70:BE00FF,100:00E5FF&section=header&animation=twinkling" />
 
 </div>
 
 ---
-
-</div>
 
 ## 🎯 My Philosophy
 
@@ -196,7 +196,7 @@ I believe in:
 
 **© Biswadeep Biswas**
 
-<!-- CINEMATIC 3D CLOSING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:06B6D4,30:2563EB,65:4338CA,100:020617&section=footer&animation=fadeIn" />
+<!-- CYBERPUNK 3D NEON CLOSING -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:00E5FF,25:0066FF,55:6A00FF,80:BE00FF,100:050014&section=footer&animation=twinkling&stroke=FF00A8&strokeWidth=2" />
 
 </div>
