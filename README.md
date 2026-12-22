@@ -95,7 +95,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
-[![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FA6D6?style=for-the-badge&logo=sap&logoColor=white)](https://www.sap.com/products/erp/s4hana.html)
 
 ### 🛠️ Tools & Platforms
 
