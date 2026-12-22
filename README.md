@@ -1,6 +1,12 @@
- <div align="center">
+Hello! I'm **Biswadeep Biswas**, a technology enthusiast with a strong interest in software development, artificial intelligence, and emerging technologies.
 
-# BISWADEEP BISWAS
+I enjoy exploring how technology works, understanding complex problems, and transforming ideas into practical solutions.
+
+I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
+
+For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
+ 
+<div align="center">
 
 ### Developer | Technology Enthusiast | Problem Solver
 
@@ -10,19 +16,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
 
 </div>
-
----
-
-## 👨‍💻 About Me
-
-Hello! I'm **Biswadeep Biswas**, a technology enthusiast with a strong interest in software development, artificial intelligence, and emerging technologies.
-
-I enjoy exploring how technology works, understanding complex problems, and transforming ideas into practical solutions.
-
-I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
-
-For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
-
 ---
 
 ## 🧠 Areas of Interest
@@ -137,8 +130,6 @@ I believe in:
 
 ## 🌐 Connect With Me
 
-<div align="center">
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadeep-biswas-77965a2b6)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
@@ -148,8 +139,6 @@ I believe in:
 [![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NuiPEdAJs/)
 
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BiswadeepBisw17)
-
-</div>
 
 ---
 
