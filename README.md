@@ -45,7 +45,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![SQL](./images/sql-logo.webp)](https://www.w3schools.com/sql/)
+[![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg)](https://www.w3schools.com/sql/)
 
 ### 🌐 Development
 
