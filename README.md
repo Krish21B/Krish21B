@@ -45,7 +45,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=62)](https://www.w3schools.com/sql/)
+[![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=30)](https://www.w3schools.com/sql/)
 
 ### 🌐 Development
 
@@ -106,7 +106,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
 [![Cloudflare](https://skillicons.dev/icons?i=cloudflare)](https://www.cloudflare.com/)
 [![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com/)
-[![Google Cloud Console](https://img.shields.io/badge/Google_Cloud_Console-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://console.cloud.google.com/)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
 
 ---
 
@@ -142,4 +142,26 @@ I believe in:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswadeep-biswas-77965a2b6)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.krish21/)
+
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1NuiPEdAJs/)
+
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BiswadeepBisw17)
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 👋
+
+*Always learning. Always exploring. Always evolving.*
+
+**© Biswadeep Biswas**
+
+</div>
