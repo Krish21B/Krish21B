@@ -44,6 +44,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=60)](https://www.w3schools.com/sql/)
 
+<br>
+
 ### 🌐 Development
 
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -53,6 +55,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
 [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
+
+<br>
 
 ### 🤖 AI | ML | DL
 
@@ -77,6 +81,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![SHAP](https://img.shields.io/badge/SHAP-FF6B35?style=for-the-badge)](https://shap.readthedocs.io/)
 [![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
 
+<br>
+
 ### 📊 Data Analysis
 
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
@@ -88,11 +94,15 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![Xarray](https://img.shields.io/badge/Xarray-069AF3?style=for-the-badge)](https://xarray.dev/)
 [![Vaex](https://img.shields.io/badge/Vaex-5B8FF9?style=for-the-badge)](https://vaex.io/)
 
+<br>
+
 ### 🗄️ Database
 
 [![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 [![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+
+<br>
 
 ### 🛠️ Tools & Platforms
 
