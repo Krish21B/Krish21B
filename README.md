@@ -1,7 +1,7 @@
  <div align="center">
 
-<!-- CYBERPUNK 3D NEON OPENING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050014,20:17002B,45:4B0082,70:BE00FF,100:00E5FF&text=KRISH&fontColor=FFFFFF&fontSize=65&fontAlignY=48&animation=twinkling&stroke=00F5FF&strokeWidth=2" />
+<!-- CYBERPUNK NEON CITY OPENING — NO NAME -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050014,20:10002B,45:35005C,70:8B00FF,100:00E5FF&section=header&animation=twinkling" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=800&lines=DEVELOPER+%7C+TECHNOLOGY+ENTHUSIAST;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+INNOVATIVE+SOLUTIONS;TURNING+IDEAS+INTO+REALITY" />
 
@@ -152,14 +152,16 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ---
 
-<!-- CYBERPUNK NEON CONTRIBUTION DIVIDER -->
+<!-- CYBERPUNK NEON CITY VISUALIZATION -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:050014,35:4B0082,70:BE00FF,100:00E5FF&section=header&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:050014,25:240044,55:7500C8,80:00CFFF,100:FF00A8&section=header&animation=twinkling" />
 
 </div>
 
 ---
+
+</div>
 
 ## 🎯 My Philosophy
 
@@ -196,7 +198,7 @@ I believe in:
 
 **© Biswadeep Biswas**
 
-<!-- CYBERPUNK 3D NEON CLOSING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:00E5FF,25:0066FF,55:6A00FF,80:BE00FF,100:050014&section=footer&animation=twinkling&stroke=FF00A8&strokeWidth=2" />
+<!-- CYBERPUNK NEON CITY CLOSING — NO NAME -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00E5FF,25:0066FF,55:6A00FF,80:BE00FF,100:050014&section=footer&animation=twinkling" />
 
 </div>
