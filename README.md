@@ -7,8 +7,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 <div align="center">
 
-# Krish
-
 ![Cinematic Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:005C97,100:00D4FF&height=180&section=header&text=BISWADEEP%20BISWAS&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn)
 
 ### Developer | Technology Enthusiast | Problem Solver
