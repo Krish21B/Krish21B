@@ -1,7 +1,7 @@
  <div align="center">
 
-<!-- CYBERPUNK NEON CITY OPENING — NO NAME -->
-<img width="100%" src="./cyberpunk-neon-city.gif" alt="Animated Cyberpunk Neon City" />
+<!-- DIGITAL PARTICLE FLOW OPENING — NO NAME -->
+<img width="100%" src="./digital-particle-flow.gif" alt="Animated Digital Particle Flow" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
@@ -146,14 +146,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
-
-</div>
-
----
-<!-- GITHUB CONTRIBUTION VISUALIZATION -->
-<div align="center">
-
-![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B?format=png)
 
 </div>
 
