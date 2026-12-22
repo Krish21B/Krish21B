@@ -1,13 +1,13 @@
- 
-<div align="center">
+ <div align="center">
+
 # BISWADEEP BISWAS
-### `Developer | Technology Enthusiast | Lifelong Learner`
+
+### Developer | Technology Enthusiast | Lifelong Learner
+
 *Exploring technology. Expanding possibilities. Building the future.*
 
-<br/>
-
+[![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
 ![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
-[![GitHub](https://img.shields.io/badge/GitHub-Krish21B-181717?style=for-the-badge&logo=github)](https://github.com/Krish21B)
 
 </div>
 
@@ -27,69 +27,98 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ## 🧠 Areas of Interest
 
-- Artificial Intelligence & Machine Learning
-- Full-Stack Software Development
-- Data Science & Predictive Analytics
-- Geospatial Technology & GIS
-- Remote Sensing & Environmental Data
-- Backend Architecture & API Development
-- Modern Web Technologies
-- Automation and Intelligent Systems
+- 🤖 Artificial Intelligence & Machine Learning
+- 💻 Full-Stack Software Development
+- 📊 Data Science & Predictive Analytics
+- 🌍 Geospatial Technology & GIS
+- 🛰️ Remote Sensing & Environmental Data
+- ⚙️ Backend Architecture & API Development
+- 🌐 Modern Web Technologies
+- 🔬 Automation and Intelligent Systems
 
 ---
 
 ## ⚡ Technologies & Tools
 
-<div align="center">
+### 💻 Programming Languages
 
-**Programming Languages**
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
+[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![SQL](https://skillicons.dev/icons?i=mysql)](https://www.w3schools.com/sql/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://github.com/user-attachments/assets/ebc50ffe-fb8b-43e2-aa12-846e3c018692)
-![JavaScript](https://github.com/user-attachments/assets/324f9d7e-be70-41b8-b0da-94a258a9e4fb)
-![SQL](https://github.com/user-attachments/assets/5c6a95c9-d2e7-41e7-a519-37ff68593777)
+### 🌐 Development
 
-**Development**
+[![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
+[![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
+[![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
+[![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
 
-![HTML](https://github.com/user-attachments/assets/2e85c4a5-5ef3-4f21-a574-2e3a7c2ddf97)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://github.com/user-attachments/assets/a273d37a-9b80-41ef-9817-837f4fba1e68)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+### 🤖 AI | ML | DL
 
-**Data Analysis**
+[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
+[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)](https://matplotlib.org/)
+[![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
+[![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)](https://xgboost.readthedocs.io/)
+[![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)](https://lightgbm.readthedocs.io/)
+[![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)](https://catboost.ai/)
+[![PyTorch](https://skillicons.dev/icons?i=pytorch)](https://pytorch.org/)
+[![TensorFlow](https://skillicons.dev/icons?i=tensorflow)](https://www.tensorflow.org/)
+[![Keras](https://skillicons.dev/icons?i=keras)](https://keras.io/)
+[![JAX](https://img.shields.io/badge/JAX-9B59B6?style=for-the-badge)](https://docs.jax.dev/)
+[![Hugging Face](https://skillicons.dev/icons?i=huggingface)](https://huggingface.co/)
+[![OpenCV](https://skillicons.dev/icons?i=opencv)](https://opencv.org/)
+[![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge)](https://spacy.io/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)](https://www.langchain.com/)
+[![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7047EB?style=for-the-badge)](https://www.llamaindex.ai/)
+[![Optuna](https://img.shields.io/badge/Optuna-4B8BBE?style=for-the-badge)](https://optuna.org/)
+[![SHAP](https://img.shields.io/badge/SHAP-FF6B35?style=for-the-badge)](https://shap.readthedocs.io/)
+[![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)](https://mlflow.org/)
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+### 📊 Data Analysis
 
-**Database**
+[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
+[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
+[![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge)](https://pola.rs/)
+[![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)](https://scipy.org/)
+[![Statsmodels](https://img.shields.io/badge/Statsmodels-3776AB?style=for-the-badge)](https://www.statsmodels.org/)
+[![PyArrow](https://img.shields.io/badge/PyArrow-3776AB?style=for-the-badge)](https://arrow.apache.org/docs/python/)
+[![Xarray](https://img.shields.io/badge/Xarray-069AF3?style=for-the-badge)](https://xarray.dev/)
+[![Vaex](https://img.shields.io/badge/Vaex-5B8FF9?style=for-the-badge)](https://vaex.io/)
 
-![MongoDB]()
-![MySQL]()
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+### 🗄️ Database
 
-**Tools**
+[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+[![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FA6D6?style=for-the-badge&logo=sap&logoColor=white)](https://www.sap.com/products/erp/s4hana.html)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### 🛠️ Tools & Platforms
 
-</div>
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+[![Cloudflare](https://skillicons.dev/icons?i=cloudflare)](https://www.cloudflare.com/)
+[![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com/)
+[![Google Developer Console](https://img.shields.io/badge/Google_Developer_Console-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://console.cloud.google.com/)
 
 ---
 
-## 📈 GitHub Activity
+## 📈 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
 
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946" />
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
 
 </div>
 
@@ -99,8 +128,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 > "Stay curious. Think critically. Learn continuously. Create something meaningful."
 
-I believe in:
-
 - **Curiosity:** Never stop exploring and asking questions.
 - **Learning:** Every challenge is an opportunity to grow.
 - **Innovation:** Think beyond conventional approaches.
@@ -109,16 +136,22 @@ I believe in:
 
 ---
 
-## 🌐 Connect
+## 🌐 Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krish21B)
 
-<br/>
+</div>
 
-### Thanks for stopping by!
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 👋
 
 *Always learning. Always exploring. Always evolving.*
+
+**© Biswadeep Biswas**
 
 </div>
