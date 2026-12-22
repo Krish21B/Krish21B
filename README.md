@@ -180,7 +180,7 @@ I believe in:
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/BiswadeepBisw17">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" height="45" alt="X" />
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" height="40" alt="X" />
   </a>
 </p>
 
