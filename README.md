@@ -7,6 +7,7 @@ I'm particularly interested in the intersection of software engineering, intelli
 For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
 
 ---
+<br>
  
 <div align="center">
 
@@ -18,6 +19,8 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ![Profile Views](https://komarev.com/ghpvc/?username=Krish21B&style=for-the-badge&color=E63946)
 
 </div>
+
+<br>
 
 ---
 
