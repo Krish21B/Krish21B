@@ -170,12 +170,15 @@ I believe in:
   <a href="https://www.linkedin.com/in/biswadeep-biswas-77965a2b6">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/its.krish21/">
     <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.facebook.com/share/1NuiPEdAJs/">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" alt="Facebook" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/BiswadeepBisw17">
     <img src="https://cdn.simpleicons.org/x/FFFFFF" height="45" alt="X" />
   </a>
