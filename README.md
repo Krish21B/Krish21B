@@ -1,7 +1,7 @@
  <div align="center">
 
 <!-- CINEMATIC 3D OPENING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,25:172554,60:4F46E5,100:06B6D4&text=BISWADEEP%20BISWAS&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=twinkling&stroke=38BDF8" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,25:172554,60:4F46E5,100:06B6D4&text=Krish%20&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=twinkling&stroke=38BDF8" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
@@ -146,15 +146,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
-
-</div>
-
----
-
-<!-- GITHUB CONTRIBUTION VISUALIZATION -->
-<div align="center">
-
-![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B)
 
 </div>
 
