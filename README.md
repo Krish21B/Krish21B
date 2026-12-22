@@ -2,7 +2,7 @@
 
 # BISWADEEP BISWAS
 
-### Developer | Technology Enthusiast | Lifelong Learner
+### Developer | Technology Enthusiast | Problem Solver
 
 *Exploring technology. Expanding possibilities. Building the future.*
 
