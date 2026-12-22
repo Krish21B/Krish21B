@@ -1,7 +1,12 @@
  <div align="center">
 
-<!-- DIGITAL PARTICLE FLOW OPENING — NO NAME -->
-<img width="100%" src="./digital-particle-flow.gif" alt="Animated Digital Particle Flow" />
+<div align="center">
+  <img
+    width="100%"
+    src="./digital-particle-flow.gif"
+    alt="Digital Particle Flow Animation"
+  />
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
