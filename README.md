@@ -1,9 +1,6 @@
 Hello! I'm **Biswadeep Biswas**, a technology enthusiast with a strong interest in software development, artificial intelligence, and emerging technologies.
-
 I enjoy exploring how technology works, understanding complex problems, and transforming ideas into practical solutions.
-
 I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
-
 For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
 
 ---
