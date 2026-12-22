@@ -151,10 +151,10 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ---
 
-<!-- 3D CONTRIBUTION VISUALIZATION -->
+<!-- GITHUB CONTRIBUTION VISUALIZATION -->
 <div align="center">
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Krish21B&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true)
+![GitHub Contributions](https://github-contributions.vercel.app/api/v1/Krish21B)
 
 </div>
 
