@@ -52,6 +52,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
+[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
 [![FastAPI](https://skillicons.dev/icons?i=fastapi)](https://fastapi.tiangolo.com/)
 [![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
 [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)](https://tailwindcss.com/)
