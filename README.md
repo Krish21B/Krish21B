@@ -41,12 +41,12 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ## ⚡ Technologies & Tools
 
 ### 💻 Programming Languages
-<div align="center">
+
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
 [![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![SQL](https://commons.wikimedia.org/wiki/Special:FilePath/Sql_data_base_with_logo.svg?width=60)](https://www.w3schools.com/sql/)
-</div>
+
 ### 🌐 Development
 <div align="center">
 [![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
