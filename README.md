@@ -174,10 +174,10 @@ I believe in:
     <img src="https://skillicons.dev/icons?i=instagram" height="45" alt="Instagram" />
   </a>
   <a href="https://www.facebook.com/share/1NuiPEdAJs/">
-    <img src="https://skillicons.dev/icons?i=facebook" height="45" alt="Facebook" />
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" height="45" alt="Facebook" />
   </a>
   <a href="https://x.com/BiswadeepBisw17">
-    <img src="https://skillicons.dev/icons?i=x" height="45" alt="X" />
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" height="45" alt="X" />
   </a>
 </p>
 
