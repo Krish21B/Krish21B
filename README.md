@@ -141,16 +141,20 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ## 📈 GitHub Statistics
 
+<div align="center">
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krish21B&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=FFFFFF)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish21B&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=FFFFFF)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krish21B&theme=tokyonight&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946)
+
+</div>
 
 ---
 
 <!-- 3D CONTRIBUTION VISUALIZATION -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Krish21B/Krish21B/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" />
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Krish21B&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true)
 
 </div>
 
