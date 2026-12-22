@@ -5,6 +5,8 @@ I enjoy exploring how technology works, understanding complex problems, and tran
 I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
 
 For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
+
+---
  
 <div align="center">
 
