@@ -1,9 +1,9 @@
-<div align="center">
+ <div align="center">
 
 <!-- CINEMATIC 3D OPENING -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,25:1E1B4B,55:4338CA,80:2563EB,100:06B6D4&text=Krish&fontColor=FFFFFF&fontSize=52&fontAlignY=40&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=23&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
 </div>
 
@@ -197,6 +197,6 @@ I believe in:
 **© Biswadeep Biswas**
 
 <!-- CINEMATIC 3D CLOSING -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:06B6D4,35:2563EB,70:4338CA,100:020617&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:06B6D4,30:2563EB,65:4338CA,100:020617&section=footer&animation=fadeIn" />
 
 </div>
