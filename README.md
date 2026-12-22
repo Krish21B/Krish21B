@@ -1,23 +1,21 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:172554,70:7C3AED,100:00D4FF&height=190&section=header&animation=fadeIn" />
+<!-- CINEMATIC 3D OPENING -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,25:172554,60:4F46E5,100:06B6D4&text=BISWADEEP%20BISWAS&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=twinkling&stroke=38BDF8" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Exploring+Technology;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Developer+%7C+Technology+Enthusiast;Exploring+Artificial+Intelligence;Building+Innovative+Solutions;Turning+Ideas+Into+Reality" />
 
 </div>
 
 Hello! I'm **Biswadeep**, a technology enthusiast with a strong interest in software development, artificial intelligence, and emerging technologies.
-
 I enjoy exploring how technology works, understanding complex problems, and transforming ideas into practical solutions.
-
 I'm particularly interested in the intersection of software engineering, intelligent systems, data science, and geospatial technology.
-
 For me, programming is more than writing code — it's about curiosity, creativity, problem-solving, and continuous improvement.
 
 ---
 
 <br>
-
+ 
 <div align="center">
 
 ### Developer | Technology Enthusiast | Problem Solver
@@ -47,13 +45,12 @@ For me, programming is more than writing code — it's about curiosity, creativi
 ---
 
 <div align="center">
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=3&section=header" />
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
 </div>
 
 ## ⚡ Technologies & Tools
-
 <div align="center">
-
+ 
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
@@ -132,15 +129,15 @@ For me, programming is more than writing code — it's about curiosity, creativi
 [![AWS](https://skillicons.dev/icons?i=aws)](https://aws.amazon.com/)
 [![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/)
 
-</div>
-
-<div align="center">
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0D1117&height=3&section=header" />
-</div>
-
 <br>
 
+</div>
+
 ---
+
+<div align="center">
+<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:312E81,100:0EA5E9&height=4&section=header" />
+</div>
 
 ## 📈 GitHub Statistics
 
@@ -150,12 +147,7 @@ For me, programming is more than writing code — it's about curiosity, creativi
 
 ---
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E63946&center=true&vCenter=true&width=600&lines=Code.;Create.;Innovate.;Repeat." />
-
-</div>
-
+<!-- 3D CONTRIBUTION VISUALIZATION -->
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Krish21B/Krish21B/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub Contribution Snake" />
@@ -163,7 +155,6 @@ For me, programming is more than writing code — it's about curiosity, creativi
 </div>
 
 ---
-
 </div>
 
 ## 🎯 My Philosophy
@@ -201,6 +192,7 @@ I believe in:
 
 **© Biswadeep Biswas**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,40:172554,100:050816&height=160&section=footer&animation=fadeIn" />
+<!-- CINEMATIC 3D CLOSING -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=160&color=0:06B6D4,40:4F46E5,75:172554,100:020617&section=footer&animation=twinkling" />
 
 </div>
